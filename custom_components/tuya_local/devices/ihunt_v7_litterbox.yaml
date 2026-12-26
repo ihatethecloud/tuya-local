@@ -95,7 +95,12 @@ entities:
         name: type
         mapping:
           - dps_val: 1
+            value: cat_out
+          - dps_val: 2
             value: toilet_duration
+          - dps_val: 3
+            value: cat_weight
+          # Observed dps_val: 5 with payload 0 when returning to standby after cleaning
       - id: 193
         type: base64
         optional: true
@@ -279,7 +284,7 @@ entities:
             value: null
           - value: message
       - id: 212
-        type: utf16b64
+        type: base64
         optional: true
         name: message
   - entity: switch
